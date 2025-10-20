@@ -1,0 +1,165 @@
+  
+        .container{
+    width: 100%;
+    height: 100vh;
+      background-color:aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Calculator{
+    background-color: #3a4452;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+.Calculator form input{
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    box-shadow: -8px -8px 15px rgba(255,255, 255, 0.1) 5px 5Px 15px rgba(0,0, 0, 0.2);
+    background: transparent;
+    font-size: 20PX;
+    color: #fff;
+    cursor: pointer;
+    margin: 10px;
+}
+form .display{
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+}
+form .display input{
+    text-align: right;
+    flex: 1;
+   font-size: 45px;
+  box-shadow: none;
+   height: 100px;
+}
+form input.equal{
+    width: 145px;
+}
+ form input.first{
+    color: red;
+}
+form input.n7{
+    color: aqua;
+    
+
+}
+form input.n6{
+    color: aqua;
+    
+}
+
+form input.n5{
+    color: aqua;
+    
+
+}
+form input.n4{
+    color: aqua;
+    
+
+}
+form input.n3{
+    color: aqua;
+    
+
+}
+form input.n2{
+    color: aqua;
+    
+
+}
+form input.n1{
+    color: aqua;
+    
+
+}
+form input.n8{
+    color: aqua;
+    
+
+}
+form input.n9{
+    color: aqua;
+    
+
+}
+form input.n0{
+    color: aqua;
+    
+
+}
+form input.n00{
+    color: aqua;
+    
+
+}
+.n7:hover{
+    background-color: pink;
+      color: red;
+}
+
+.n6:hover{
+  background-color: bisque;
+  color: blue;
+    
+}
+.n8:hover{
+  background-color: yellow;
+  color: darkgreen;
+    
+}
+.n9:hover{
+  background-color: orange;
+  color: deeppink;
+    
+}
+.n5:hover{
+  background-color: slateblue;
+  color: lime;
+    
+}
+.n4:hover{
+  background-color: aqua;
+  color: black;
+    
+}
+.n1:hover{
+  background-color: darkseagreen;
+  color: bisque;
+    
+}
+.n2:hover{
+  background-color: chartreuse;
+  color: crimson;
+    
+}
+.n3:hover{
+  background-color: pink;
+  color: dodgerblue;
+    
+}
+.n00:hover{
+  background-color: yellow;
+  color: darkgreen;
+    
+}
+.n0:hover{
+  background-color: orange;
+  color: deeppink;
+    
+}
+.first:hover{
+    background-color: pink;
+}
+form input.equal{
+    color: red;
+}
+.equal:hover{
+    background-color: darkseagreen;
+}
+ 
